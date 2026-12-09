@@ -14,7 +14,7 @@ tempfile = "3"
 zip.workspace = true
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Media_Audio",
     "Win32_Media_MediaFoundation",
@@ -27,10 +27,10 @@ windows = { version = "0.62", features = [
     "Win32_Graphics_Direct3D11",
     "Win32_Graphics_Dxgi_Common",
 ] }
-windows-core = "0.100"
+windows-core = "0.101"
 
 [target.'cfg(windows)'.dev-dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Media_Audio",
     "Win32_Foundation",
     "Win32_Graphics_Imaging",
